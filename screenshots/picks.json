@@ -1,0 +1,153 @@
+[
+  {
+    "src": "bevel/p-10.png",
+    "out": "bevel-01-surface-promise.png",
+    "boxes": [
+      {"bbox": [0.04, 0.05, 0.97, 0.30], "label": "Marketing tiles: performance-as-virtue verbs (Recovery, Fuel, Sleep, Push)"}
+    ]
+  },
+  {
+    "src": "bevel/p-06.png",
+    "out": "bevel-02-primary-metric.png",
+    "boxes": [
+      {"bbox": [0.05, 0.36, 0.95, 0.66], "label": "Single-number compression: Sleep 67%, Strain 38%, Nutrition 83"}
+    ]
+  },
+  {
+    "src": "bevel/p-03.png",
+    "out": "bevel-03-locked-tags.png",
+    "boxes": [
+      {"bbox": [0.07, 0.08, 0.36, 0.95], "label": "Journal: tracked entries (Sugar, Alcohol, Caffeine, Mood, Hydration)"},
+      {"bbox": [0.38, 0.08, 0.66, 0.95], "label": "Recovery score: Locked tags require 5 yes's + 5 no's over 90 days"},
+      {"bbox": [0.68, 0.08, 0.93, 0.95], "label": "Same gating on Sleep score: data obligation precedes analysis"}
+    ]
+  },
+  {
+    "src": "bevel/p-08.png",
+    "out": "bevel-04-coaching-and-calibration.png",
+    "boxes": [
+      {"bbox": [0.13, 0.42, 0.49, 0.65], "label": "Coaching card: 'Efficient Morning Workout... keeping you within your normal range'"},
+      {"bbox": [0.55, 0.50, 0.92, 0.80], "label": "Target Strain Calibration: 'allow up to 2 weeks for the app to learn'"}
+    ]
+  },
+  {
+    "src": "bevel/p-01.png",
+    "out": "bevel-05-aitone-chatbot.png",
+    "boxes": [
+      {"bbox": [0.10, 0.18, 0.50, 0.70], "label": "Chatbot prescribes VO2 Max boost as corrective"},
+      {"bbox": [0.55, 0.18, 0.92, 0.70], "label": "'Cardio Load currently showing Overtraining... focus on recovery'"}
+    ]
+  },
+  {
+    "src": "bevel/p-05.png",
+    "out": "bevel-06-aspirational-onboarding.png",
+    "boxes": [
+      {"bbox": [0.05, 0.55, 0.95, 0.95], "label": "Aspirational arc: 'Go the extra mile', 'Train smarter, not harder', 'Get stronger'"}
+    ]
+  },
+  {
+    "src": "bevel/p-09.png",
+    "out": "bevel-07-paywall.png",
+    "boxes": [
+      {"bbox": [0.07, 0.05, 0.30, 0.95], "label": "Paywall: pricing + 'Unlock All Historical Data' (user's past as paid asset)"},
+      {"bbox": [0.31, 0.04, 0.55, 0.30], "label": "Social proof: '4.7+', '100k+ members'"}
+    ]
+  },
+
+  {
+    "src": "opal/p-2.png",
+    "out": "opal-01-fight-back.png",
+    "boxes": [
+      {"bbox": [0.10, 0.05, 0.65, 0.32], "label": "Combative framing: 'It's time to fight back'"},
+      {"bbox": [0.45, 0.34, 0.85, 0.85], "label": "Lifetime savings: '6 years of life reclaimed'"}
+    ]
+  },
+  {
+    "src": "opal/p-1.png",
+    "out": "opal-02-dashboard.png",
+    "boxes": [
+      {"bbox": [0.27, 0.04, 0.50, 0.36], "label": "Dashboard: '3h 37m' screen time + gem orb as focus-quality verdict"}
+    ]
+  },
+  {
+    "src": "opal/p-3.png",
+    "out": "opal-03-focusreport-guilt.png",
+    "boxes": [
+      {"bbox": [0.30, 0.05, 0.45, 0.97], "label": "Comparative delta: 'X.X% higher than you declared' (red bar)"},
+      {"bbox": [0.55, 0.05, 0.70, 0.97], "label": "Lifetime projection: '23 years... looking down at your phone'"}
+    ]
+  },
+  {
+    "src": "opal/p-6.png",
+    "out": "opal-04-control-architecture.png",
+    "boxes": [
+      {"bbox": [0.50, 0.30, 0.97, 0.55], "label": "App Lock: 'blocked at all times' (Instagram example)"},
+      {"bbox": [0.05, 0.65, 0.50, 0.85], "label": "Deep Focus: 'maximum level of protection, you can't bypass or cancel'"},
+      {"bbox": [0.50, 0.55, 0.97, 0.95], "label": "Friends Screen Time leaderboard: focus as publicly comparable virtue"}
+    ]
+  },
+  {
+    "src": "opal/p-5.png",
+    "out": "opal-05-aspirational-block.png",
+    "boxes": [
+      {"bbox": [0.05, 0.05, 0.50, 0.92], "label": "Use cases: 'Different ways to thrive' colonizes Family, Work, Wellbeing, Parenting"},
+      {"bbox": [0.50, 0.05, 0.97, 0.92], "label": "Desktop block: 'Work On Success, Not Reddit' + Thoreau quote"}
+    ]
+  },
+  {
+    "src": "opal/p-4.png",
+    "out": "opal-06-rewards-milestones.png",
+    "boxes": [
+      {"bbox": [0.06, 0.04, 0.24, 0.52], "label": "Reward framing: '6 years+ of your life free from distractions'"},
+      {"bbox": [0.62, 0.55, 0.80, 0.97], "label": "FIRST GEM: 'enough time to avoid 600,000 advertisements'"}
+    ]
+  },
+
+  {
+    "src": "finch/p-2.png",
+    "out": "finch-01-streak-as-primary-metric.png",
+    "boxes": [
+      {"bbox": [0.42, 0.05, 0.52, 0.97], "label": "Streak as primary metric: '1 DAY STREAK'"},
+      {"bbox": [0.62, 0.05, 0.72, 0.97], "label": "Onboarding commits user to streak before any task: 'How many days in a row...'"}
+    ]
+  },
+  {
+    "src": "finch/p-3.png",
+    "out": "finch-02-virtue-and-pet-voice.png",
+    "boxes": [
+      {"bbox": [0.66, 0.05, 0.78, 0.97], "label": "'Self-care means doing what you can, even when you're not feeling your best' — preempts excuse"},
+      {"bbox": [0.85, 0.05, 0.97, 0.97], "label": "Pet voice as nudge channel: 'Get reminders from Lee... Remember to drink water!'"}
+    ]
+  },
+  {
+    "src": "finch/p-8.png",
+    "out": "finch-03-referral-and-quests.png",
+    "boxes": [
+      {"bbox": [0.05, 0.04, 0.30, 0.50], "label": "Referral economy: 'Love Finch? Invite your sheepss!' + Rainbow Stones"},
+      {"bbox": [0.05, 0.52, 0.95, 0.97], "label": "Daily Quests: 'Complete a goal', 'Practice Gratitude' — operant reinforcement"}
+    ]
+  },
+  {
+    "src": "finch/p-9.png",
+    "out": "finch-04-shop-and-event.png",
+    "boxes": [
+      {"bbox": [0.04, 0.04, 0.20, 0.52], "label": "Mr. Precious Shop: currency-gated cosmetic economy"},
+      {"bbox": [0.62, 0.50, 0.97, 0.97], "label": "Seasonal event 'Poolside Pals': time-limited exclusive items"}
+    ]
+  },
+  {
+    "src": "finch/p-7.png",
+    "out": "finch-05-streak-settings-and-quit-warning.png",
+    "boxes": [
+      {"bbox": [0.39, 0.05, 0.65, 0.55], "label": "Streak settings: 'Don't find Streaks motivating? You can turn them off' + Pause mode — anticipates friction"},
+      {"bbox": [0.20, 0.55, 0.50, 0.97], "label": "Quit-hatching warning: 'All your stones and gifts will be lost' — sunk cost"}
+    ]
+  },
+  {
+    "src": "finch/p-6.png",
+    "out": "finch-06-account-deletion.png",
+    "boxes": [
+      {"bbox": [0.30, 0.05, 0.57, 0.50], "label": "Account deletion routes through: 'I want to continue my journey' — exit framed as abandonment"}
+    ]
+  }
+]

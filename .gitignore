@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+*.tmp
+
+# Third-party reference material: large, re-obtainable, not own work.
+# Un-ignore if you want these backed up under version control.
+/reference-theses/
+/ux-classes/

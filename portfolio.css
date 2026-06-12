@@ -1,0 +1,61 @@
+/* Artifact portfolio stylesheet — image-forward, one artifact per page. */
+
+@page {
+  size: A4 landscape;
+  margin: 1.6cm;
+  @bottom-right {
+    content: counter(page);
+    font-family: "Inter", sans-serif;
+    font-size: 9pt;
+    color: #888;
+  }
+}
+
+@page:first {
+  @bottom-right { content: none; }
+}
+
+html, body {
+  font-family: "Inter Variable", "Inter", sans-serif;
+  color: #1A1A18;
+  background: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  font-size: 34pt;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  margin: 1.2cm 0 0.5em;
+  color: #0D0D0C;
+}
+
+h2 {
+  font-size: 15pt;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #6E6E6E;
+  margin: 0 0 0.4em;
+  page-break-before: always;
+  page-break-after: avoid;
+}
+
+figure { margin: 0; page-break-inside: avoid; }
+
+p {
+  font-size: 11pt;
+  line-height: 1.55;
+  max-width: 22cm;
+  margin: 0 0 0.7em;
+}
+
+strong { font-weight: 700; }
+
+img {
+  max-width: 100%;
+  max-height: 16.5cm;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}

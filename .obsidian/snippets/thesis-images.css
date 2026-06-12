@@ -1,0 +1,33 @@
+/* Thesis: full-width images in preview and PDF export.
+ * Images fill the content width regardless of their natural size.
+ * Captions (italicized text directly below an image) center under the image.
+ */
+
+.markdown-preview-view img,
+.markdown-rendered img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.5em auto 0.5em auto;
+}
+
+/* Italic caption immediately following an image: center it. */
+.markdown-preview-view p > em:only-child,
+.markdown-rendered p > em:only-child {
+  display: block;
+  text-align: center;
+  font-size: 0.92em;
+  color: var(--text-muted);
+  margin-bottom: 1.5em;
+}
+
+/* Print / PDF export: same rules apply, slightly tighter spacing. */
+@media print {
+  .markdown-preview-view img,
+  .markdown-rendered img {
+    width: 100%;
+    max-width: 100%;
+    page-break-inside: avoid;
+  }
+}

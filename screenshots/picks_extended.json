@@ -1,0 +1,169 @@
+[
+  {
+    "src": "bevel/p-04.png",
+    "out": "bevel-08-aspirational-arc.png",
+    "boxes": [
+      {"bbox": [0.05, 0.10, 0.35, 0.70], "label": "Onboarding habit toggles: 'Improve sleep habits' / 'Improve eating habits' (virtue declared at onboarding)"},
+      {"bbox": [0.72, 0.10, 0.86, 0.70], "label": "'86%' splash with 'Train smarter, not harder': high-recovery as visual ideal"}
+    ]
+  },
+  {
+    "src": "bevel/p-02.png",
+    "out": "bevel-09-data-variety.png",
+    "boxes": [
+      {"bbox": [0.05, 0.05, 0.30, 0.35], "label": "Nutrition with '1,057 kcal' + macro breakdown (diet datafied)"},
+      {"bbox": [0.36, 0.66, 0.60, 0.95], "label": "Strain ring '38%' (single-number compression for training load)"},
+      {"bbox": [0.62, 0.06, 0.85, 0.34], "label": "Sub-metric: '24.7g' counter on diet screen"}
+    ]
+  },
+  {
+    "src": "bevel/p-07.png",
+    "out": "bevel-10-sleep-legibility.png",
+    "boxes": [
+      {"bbox": [0.20, 0.10, 0.35, 0.40], "label": "Sleep Score 70%: sleep reduced to a percentage"},
+      {"bbox": [0.20, 0.40, 0.35, 0.85], "label": "Sleep stages timeline (Light/REM/Deep): rest decomposed and graded"},
+      {"bbox": [0.04, 0.55, 0.18, 0.65], "label": "'Sleep Score Trending Down': direction of change made evaluative"}
+    ]
+  },
+  {
+    "src": "bevel/p-11.png",
+    "out": "bevel-11-lifestyle-tiles.png",
+    "boxes": [
+      {"bbox": [0.05, 0.05, 0.50, 0.50], "label": "'Pushing limits' tile: athletic body as Bevel subject"},
+      {"bbox": [0.50, 0.50, 0.95, 0.95], "label": "'Resetting' tile: even rest framed as productivity reset"}
+    ]
+  },
+  {
+    "src": "bevel/p-12.png",
+    "out": "bevel-12-claim-tiles.png",
+    "boxes": [
+      {"bbox": [0.05, 0.07, 0.25, 0.40], "label": "'Identify your stress triggers': system can do what user can't (assumed deficit)"},
+      {"bbox": [0.27, 0.07, 0.47, 0.40], "label": "'Know when to push, and when to rest': verbatim surface promise"},
+      {"bbox": [0.50, 0.07, 0.95, 0.45], "label": "'Balance Your Cardio Load — 118 Productive': physiology compressed to one number labelled 'Productive'"}
+    ]
+  },
+  {
+    "src": "bevel/p-08.png",
+    "out": "bevel-13-target-strain-calibration.png",
+    "boxes": [
+      {"bbox": [0.55, 0.50, 0.92, 0.80], "label": "Target Strain Calibration: 'Please allow up to 2 weeks for the app to learn your normal pattern' — user is the trainee"},
+      {"bbox": [0.18, 0.55, 0.45, 0.65], "label": "'It's smart to focus on active recovery, especially with your Cardio Status currently in Overtrain' — rest legible only as performance recovery"}
+    ]
+  },
+  {
+    "src": "bevel/p-03.png",
+    "out": "bevel-14-journal-and-lock-system.png",
+    "boxes": [
+      {"bbox": [0.07, 0.12, 0.36, 0.92], "label": "Journal: daily-life inputs (Sugar, Alcohol, Caffeine, Mood, Hydration)"},
+      {"bbox": [0.39, 0.10, 0.65, 0.30], "label": "Promise: 'An analysis of how your daily behaviors and habits affect your recovery'"},
+      {"bbox": [0.39, 0.30, 0.65, 0.45], "label": "Gating rule: 'Record at least 5 yes's and 5 no's in the last 90 days to unlock impact analysis' (90-day data tribute)"}
+    ]
+  },
+  {
+    "src": "opal/p-2.png",
+    "out": "opal-07-claim-text.png",
+    "boxes": [
+      {"bbox": [0.10, 0.05, 0.85, 0.32], "label": "Hero claim: '5 to 6 hours... It's time to fight back' — combative framing of phone use"},
+      {"bbox": [0.45, 0.34, 0.85, 0.85], "label": "'Average time saved thanks to Opal — 6 years of life reclaimed' (lifetime moral capital)"}
+    ]
+  },
+  {
+    "src": "opal/p-6.png",
+    "out": "opal-08-feature-grid.png",
+    "boxes": [
+      {"bbox": [0.50, 0.30, 0.92, 0.55], "label": "App Lock for Instagram: 'Create semi-permanent locks on the most distracting apps'"},
+      {"bbox": [0.10, 0.72, 0.40, 0.85], "label": "Deep Focus copy verbatim: 'Need ultimate focus? Deep Focus is the maximum level of protection — you can't bypass or cancel'"},
+      {"bbox": [0.50, 0.55, 0.92, 0.85], "label": "Friends Screen Time leaderboard with named ranking and exact times (focus as publicly comparable virtue)"}
+    ]
+  },
+  {
+    "src": "opal/p-3.png",
+    "out": "opal-09-focusreport-full-sequence.png",
+    "boxes": [
+      {"bbox": [0.30, 0.05, 0.45, 0.97], "label": "Self-contract delta: 'X.X% higher than you declared' (red bar)"},
+      {"bbox": [0.45, 0.05, 0.60, 0.97], "label": "Temporal dread: '22 / 23 / 24 years... looking down at your phone'"},
+      {"bbox": [0.55, 0.50, 0.70, 0.85], "label": "Peer aggregate: 'Opal members saved 19 years yesterday'"},
+      {"bbox": [0.70, 0.05, 0.85, 0.97], "label": "Recap: '-15m Avg Time Saved Per Day' + '3 YEARS Potential Lifetime Savings'"}
+    ]
+  },
+  {
+    "src": "opal/p-7.png",
+    "out": "opal-10-marketing-stack.png",
+    "boxes": [
+      {"bbox": [0.20, 0.04, 0.80, 0.35], "label": "'Track your focus — See your screen time and focus change in real time'"},
+      {"bbox": [0.20, 0.36, 0.80, 0.65], "label": "'Set your Blocks — Take control of your day by blocking the apps of your choice, whether it's on your phone or desktop'"},
+      {"bbox": [0.20, 0.66, 0.80, 0.97], "label": "'Open apps mindfully' (friction at access)"}
+    ]
+  },
+  {
+    "src": "finch/p-4.png",
+    "out": "finch-07-pet-personalisation.png",
+    "boxes": [
+      {"bbox": [0.18, 0.15, 0.36, 0.95], "label": "Pet pronouns chosen by user (he/him, she/her, they/them) — care relationship gendered by user"},
+      {"bbox": [0.42, 0.15, 0.65, 0.95], "label": "Pet named by user (Tiger / Lee) — user authors the dependency"},
+      {"bbox": [0.66, 0.15, 0.85, 0.95], "label": "Pet trait selected (Resilience / Security / Logic) — care personality projected from user input"}
+    ]
+  },
+  {
+    "src": "finch/p-3.png",
+    "out": "finch-08-hatching-and-virtue.png",
+    "boxes": [
+      {"bbox": [0.13, 0.10, 0.20, 0.85], "label": "'Finch — Your new self-care best friend' (verbatim surface promise)"},
+      {"bbox": [0.65, 0.10, 0.78, 0.85], "label": "'Self-care means doing what you can, even when you're not feeling your best' (preempts excuse)"},
+      {"bbox": [0.78, 0.10, 0.88, 0.85], "label": "'Now, when you take care of yourself, you take care of me, too! Let's do it together, always!' (Wellness Syndrome via pet metaphor)"},
+      {"bbox": [0.85, 0.10, 0.97, 0.97], "label": "'Get reminders from Lee — Remember to drink water!' (notifications routed through pet voice)"}
+    ]
+  },
+  {
+    "src": "finch/p-2.png",
+    "out": "finch-09-streak-commitment.png",
+    "boxes": [
+      {"bbox": [0.18, 0.10, 0.28, 0.85], "label": "Plus paywall mid-hatching: 'But we'd love for you to try Finch Plus for 7 days free first'"},
+      {"bbox": [0.42, 0.05, 0.52, 0.97], "label": "'1 DAY STREAK' (streak as primary metric)"},
+      {"bbox": [0.62, 0.05, 0.72, 0.97], "label": "'How many days in a row will you take care of Lee?' (streak commitment before any task)"},
+      {"bbox": [0.82, 0.05, 0.97, 0.97], "label": "'Lee widget' (app extends to home screen)"}
+    ]
+  },
+  {
+    "src": "finch/p-7.png",
+    "out": "finch-10-streak-repair-economy.png",
+    "boxes": [
+      {"bbox": [0.18, 0.05, 0.30, 0.40], "label": "'3 day streak!' (streak primary metric)"},
+      {"bbox": [0.18, 0.42, 0.30, 0.65], "label": "'Streak Repair — 1/2 ON HAND — Start 3 more adventures to earn a Repair' (monetised buffer)"}
+    ]
+  },
+  {
+    "src": "finch/p-7.png",
+    "out": "finch-11-egg-hatching-as-repair.png",
+    "boxes": [
+      {"bbox": [0.20, 0.55, 0.50, 0.97], "label": "Micropet egg progress: '4 goal completions until hatch! The egg is developing well!' (hatching driven by additional compliance)"},
+      {"bbox": [0.50, 0.55, 0.80, 0.97], "label": "Unlink confirmation: 'Are you sure you want to stop hatching this Micropet egg? The current goal and any progress towards hatching will be unlinked' (sunk-cost severance)"}
+    ]
+  },
+  {
+    "src": "finch/p-9.png",
+    "out": "finch-12-shop-and-scarcity.png",
+    "boxes": [
+      {"bbox": [0.05, 0.05, 0.25, 0.50], "label": "Mr. Precious Shop: currency-gated cosmetics economy"},
+      {"bbox": [0.27, 0.05, 0.45, 0.50], "label": "Limited availability: 'Shop opens in 2 days' countdown"},
+      {"bbox": [0.45, 0.05, 0.60, 0.50], "label": "Age-gating: 'needs to be a toddler to unlock' (developmental authority)"}
+    ]
+  },
+  {
+    "src": "finch/p-8.png",
+    "out": "finch-13-quest-economy.png",
+    "boxes": [
+      {"bbox": [0.05, 0.05, 0.30, 0.50], "label": "'Love Finch? Invite your sheepss!' referral landing"},
+      {"bbox": [0.07, 0.20, 0.30, 0.50], "label": "Itemised referral rewards: 200 Rainbow Stones, Bear Reward, Crystal for Lee"},
+      {"bbox": [0.30, 0.55, 0.65, 0.95], "label": "Daily Quests: 'Practice an affirmation / Repeat an affirmation 3 times / Practice gratitude' (operant schedule)"}
+    ]
+  },
+  {
+    "src": "finch/p-1.png",
+    "out": "finch-14-basic-task-goals.png",
+    "boxes": [
+      {"bbox": [0.05, 0.60, 0.25, 0.95], "label": "Basic-task goals tracked: 'Out of Bed' / 'Drink water' / 'Wash my face' (user assumed unable to do these without scaffolding)"},
+      {"bbox": [0.20, 0.05, 0.40, 0.30], "label": "'X goals left for today!' counter (persistent shortfall)"}
+    ]
+  }
+]

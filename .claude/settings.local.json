@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"/opt/homebrew/bin:$PATH\")",
+      "Bash(pdftoppm -v)",
+      "Bash(pdftotext /Users/efbakir/thesis/mar30.pdf -)",
+      "Bash(pdftotext /Users/efbakir/thesis/factsheet.pdf -)",
+      "Bash(pdfinfo /Users/efbakir/thesis/bevel-screenshots.pdf)",
+      "Bash(pdfinfo /Users/efbakir/thesis/mar30.pdf)",
+      "Bash(pdfinfo /Users/efbakir/thesis/finch-screenshots.pdf)",
+      "Bash(pdfinfo /Users/efbakir/thesis/opal-screenshots.pdf)",
+      "Bash(export PATH=/opt/homebrew/bin:$PATH)",
+      "mcp__d48a2c3d-ee36-472d-9f50-482b0d94b8e9__use_figma",
+      "Bash(pdftotext /Users/efbakir/thesis/mar31-lowq.pdf -)",
+      "Bash(pdfinfo /Users/efbakir/thesis/mar31-lowq.pdf)",
+      "mcp__3294112f-2069-4d14-bf50-fd1e714ffbc5__gmail_create_draft"
+    ]
+  }
+}

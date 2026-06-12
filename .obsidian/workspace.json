@@ -1,0 +1,306 @@
+{
+  "main": {
+    "id": "8cb6e0528385f961",
+    "type": "split",
+    "children": [
+      {
+        "id": "f53a81ff12e3b86e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6da5cbb51a5bce07",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "screenshots/highlight_inventory.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "highlight_inventory"
+            }
+          },
+          {
+            "id": "d20b3540cd89a755",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "factsheet_template_content.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "factsheet_template_content"
+            }
+          },
+          {
+            "id": "861cff7508bcec7a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "screenshots/cluster_highlight_plan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "cluster_highlight_plan"
+            }
+          },
+          {
+            "id": "cb1bb4ac2f835c60",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "writings/may22-master.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "may22-master"
+            }
+          },
+          {
+            "id": "10a898c76ce030e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "feedbacks/2026-04-10-supervision.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-04-10-supervision"
+            }
+          },
+          {
+            "id": "c236145a3a9ed631",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "feedbacks/2026-05-04-feedback-response.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-05-04-feedback-response"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f60fa2f9f3b967fc",
+    "type": "split",
+    "children": [
+      {
+        "id": "2e50015c5b5f92c5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8630d247848ee809",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "aca2a2a9c7559185",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "refusenik",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "65ea355762f462d6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7f74683fab5a632b",
+    "type": "split",
+    "children": [
+      {
+        "id": "dfc86e022afc9a1b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1337c73f650dbfdc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "writings/chapter4_scaffold.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for chapter4_scaffold"
+            }
+          },
+          {
+            "id": "34a6ba6dbb9aa24f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "writings/chapter4_scaffold.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from chapter4_scaffold"
+            }
+          },
+          {
+            "id": "66ceb19475cafc79",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2442732be60e9a46",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "5899317dd982bc02",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "writings/chapter4_scaffold.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of chapter4_scaffold"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "cb1bb4ac2f835c60",
+  "lastOpenFiles": [
+    "writings/images/figure-3-3-five-cluster-map.png",
+    "writings/images/figure-3-2-positioning-map.png",
+    "writings/images/figure-3-1-radar.png",
+    "writings/images/finch-factsheet-3.png",
+    "writings/images/finch-factsheet-2.png",
+    "writings/images/finch-factsheet-1.png",
+    "feedbacks/2026-05-06-supervision.md",
+    "writings/artifact_nil_brand_spec.md",
+    "writings/artifact_permit_form_scenarios.md",
+    "plan_may19.md",
+    "writings/artifact_permit_form_spec.md",
+    "writings/may5_deliverable.md",
+    "feedbacks/2026-05-04-feedback-response.md",
+    "feedbacks/2026-04-10-supervision.md",
+    "writings/chapter4_refusenik.md",
+    "writings/may5master.md",
+    "feedbacks/2026-05-04-major-changes-presentation-prep.md",
+    "writings/apr10_master.md",
+    "research/proof-check-2026-05-04.md",
+    "screenshots/highlight_inventory.md",
+    "factsheet_template_content.md",
+    "factsheet.pdf",
+    "writings/chapter4_scaffold.md",
+    "screenshots/annotated/finch-14-basic-task-goals.png",
+    "screenshots/annotated/finch-13-quest-economy.png",
+    "screenshots/annotated/finch-12-shop-and-scarcity.png",
+    "screenshots/annotated/finch-11-egg-hatching-as-repair.png",
+    "screenshots/annotated/finch-10-streak-repair-economy.png",
+    "screenshots/picks_extended.json",
+    "writings/chapter4_nil_brand.md",
+    "writings/chapter4_film_treatment.md",
+    "writings/chapter4_book_layout.md",
+    "screenshots/factsheet_minimal_set.md",
+    "screenshots/cluster_highlight_plan.md",
+    "screenshots/factsheet_image_assignments.md",
+    "screenshots/picks.json",
+    "screenshots/annotate.py",
+    "screenshots/opal",
+    "screenshots/finch",
+    "screenshots/bevel",
+    "screenshots/annotated",
+    "screenshots",
+    "writings/figma_export_punch_list.md",
+    "reference-theses/thesis-example-learnings.md",
+    "thesis-benchmark-strategy.pdf",
+    "factsheet.md"
+  ]
+}
